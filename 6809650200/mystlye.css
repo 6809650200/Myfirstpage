@@ -1,0 +1,41 @@
+body {
+    text-align:center;
+    background:url(resources/HD-wallpaper-c-018-one4studio-colors-aquarelle-art-artist-background-beige-bright-colors-design-new-pastel-premium-unique.jpg)
+}
+h1 { color: brown;}
+h2 { color: brown;}
+h3 { color: brown;}
+h4 {  color: brown;}
+h5 {  color: brown;}
+h6 { color: brown;}
+
+ul{
+    text-align: center;
+    margin: 0 auto;
+}
+
+    
+
+table{
+    margin: 0 auto;
+}
+.container {
+    margin: 100px 0 0 200px;
+    width: 70%;
+    height: 450px;
+    display:flex;
+    justify-content: center;
+    gap: 10px;
+}
+.container img{
+    width: 10%;
+    height: 100%;
+    object-fit: cover;
+    border-radius:10px ;
+    border: 2px solid color(a98-rgb rgb(249, 190, 134) green blue)
+    transition:all ease-in-out 0.5s; 
+
+}
+.container img:hover {
+    width: 25%;
+}
